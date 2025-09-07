@@ -1,0 +1,98 @@
+@use "global" as *;
+
+.c-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: rem(8);
+}
+
+.page-numbers {
+  padding-block-start: rem(2);
+  padding-block-end: rem(2);
+  padding-inline-start: rem(8);
+  padding-inline-end: rem(6);
+  color: $color-light-gray;
+  font-size: rem(20);
+  font-weight: 700;
+  letter-spacing: rem(3);
+  border-radius: 4px;
+  background: transparent;
+  transition: opacity 0.3s ease, color 0.3s ease, background 0.3s ease, translate 0.3s ease;
+  &.current {
+    color: $color-white;
+    background: $color-blue;
+  }
+  @media (any-hover: hover) {
+    &:not(.current):hover {
+      opacity: 0.7;
+      color: $color-white;
+      background: $color-blue;
+    }
+  }
+  @include mq("tab") {
+    padding-block-start: 2px;
+    padding-block-end: 2px;
+    padding-inline-start: 8px;
+    padding-inline-end: 6px;
+    font-size: 20px;
+    letter-spacing: 3px;
+  }
+}
+.page-numbers.prev,
+.page-numbers.next {
+  padding: 0;
+  position: relative;
+  width: rem(36);
+  height: rem(36);
+  border-radius: 50%;
+  background: $color-blue;
+
+  &::after {
+    content: "";
+    position: absolute;
+
+    width: rem(23);
+    height: rem(18);
+  }
+  @include mq("tab") {
+    width: 36px;
+    height: 36px;
+    &::after {
+      width: 23px;
+      height: 18px;
+    }
+  }
+}
+.page-numbers.prev {
+  margin-inline-end: rem(8);
+  &::after {
+    top: 50%;
+    left: rem(4);
+    translate: 0 -50%;
+    background: url("./public/assets/img/navigation-left.webp") no-repeat center center / contain;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      translate: -3px 0;
+    }
+  }
+  @include mq("tab") {
+    left: 4px;
+  }
+}
+.page-numbers.next {
+  margin-inline-start: rem(8);
+  &::after {
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    background: url("./public/assets/img/navigation-right.webp") no-repeat center center / contain;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      translate: 3px 0;
+    }
+  }
+}

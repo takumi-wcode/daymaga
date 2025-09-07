@@ -1,0 +1,61 @@
+@use "global" as *;
+
+.c-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(12);
+  font-size: rem(24);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 4.8px;
+  font-family: $font-family-title;
+  color: $color-dark-blue;
+  text-shadow: 0px 2px 24px rgba(0, 0, 0, 0.05);
+  img {
+    width: rem(42);
+    height: rem(22.615);
+  }
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: 6.4px;
+    img {
+      width: rem(72);
+      height: rem(38);
+    }
+  }
+}
+.c-title-small {
+  @include mq("m") {
+    img {
+      width: rem(52);
+      height: rem(28);
+    }
+  }
+}
+
+.c-title-white {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(12);
+  font-size: rem(24);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 2.4px;
+  font-family: $font-family-title;
+  color: $color-white;
+  text-shadow: 0px 2px 24px rgba(0, 0, 0, 0.05);
+  img {
+    width: rem(42);
+    height: rem(22.615);
+  }
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: 6.4px;
+    img {
+      width: rem(72);
+      height: rem(38);
+    }
+  }
+}

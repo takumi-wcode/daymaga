@@ -1,0 +1,353 @@
+@use "global" as *;
+
+// もっと見る
+.c-button-moreview {
+  color: $color-white;
+  font-family: $font-family-title;
+  font-size: rem(18);
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: 3.6px;
+  background: $color-dark-blue;
+  border-radius: 20px 20px 0px 20px;
+  border: 2px solid $color-dark-blue;
+  padding-block: rem(6);
+  padding-inline-start: rem(24);
+  padding-inline-end: rem(24);
+  box-shadow: 0px 2px 24px 0px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  @include mq("tab") {
+    font-size: max(18px, rem(20));
+    letter-spacing: 4px;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      color: $color-dark-blue;
+      background: $color-white;
+      border: 2px solid currentColor;
+    }
+  }
+}
+
+// タグ　検索欄
+
+.c-tag-button--s {
+  font-size: rem(12);
+  font-weight: 400;
+  line-height: 1.5;
+  padding-block-start: rem(2);
+  padding-block-end: rem(4);
+  padding-inline-start: rem(8);
+  padding-inline-end: rem(10);
+  background: $color-light-blue;
+  border-radius: 16px;
+  transition: opacity 0.3s ease-in-out, color 0.3s ease-in-out, background 0.3s ease-in-out;
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.9;
+      color: $color-light-blue;
+      background: $color-gray;
+    }
+  }
+  @include mq("m") {
+    font-size: 14px;
+  }
+}
+
+// タグ　カード
+.c-tag-button--m {
+  font-size: rem(12);
+  font-weight: 400;
+  line-height: 1.8;
+  padding-block-start: rem(2);
+  padding-block-end: rem(2);
+  padding-inline-start: rem(8);
+  padding-inline-end: rem(12);
+  background: $color-light-blue;
+  border-radius: 24px;
+  transition: opacity 0.3s ease-in-out;
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+  @include mq("m") {
+    font-size: 14px;
+    line-height: 1.5;
+    padding-block-start: rem(2);
+    padding-block-end: rem(4);
+    padding-inline-start: rem(8);
+    padding-inline-end: rem(10);
+  }
+}
+
+// CTA　リンクボタン
+.c-cta-button {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  transition: opacity 0.3s ease-in-out, translate 0.3s ease-in-out;
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.8;
+      translate: 0px 8px;
+    }
+  }
+}
+
+.c-cta-button__info {
+  position: relative;
+  width: fit-content;
+  font-size: rem(14);
+  font-weight: 500;
+  line-height: 1.3;
+  color: $color-white;
+  padding-block: rem(6);
+  padding-inline: rem(16);
+  border-radius: 8px 8px 8px 0px;
+  border: 1px solid $color-white;
+  background: #2a84bf;
+  @include mq("m") {
+    padding-block: 8px;
+    padding-inline: 16px;
+    font-size: 18px;
+  }
+}
+
+.c-cta-button__link {
+  margin-block-start: rem(-10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(8);
+  font-size: rem(18);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.36px;
+  font-family: $font-family-title;
+  color: #3284ba;
+  padding-block-start: rem(9);
+  padding-block-end: rem(10);
+  padding-inline-start: rem(20);
+  padding-inline-end: rem(16);
+  border-radius: 8px;
+  border: 1px solid $color-white;
+  background: $color-white;
+  svg {
+    width: rem(18);
+    height: rem(18);
+    fill: #3284ba;
+  }
+  @include mq("m") {
+    margin-block-start: -10px;
+    padding-block-start: 13px;
+    padding-block-end: 13px;
+    padding-inline-start: 32px;
+    padding-inline-end: 32px;
+    gap: 8px;
+    color: $color-dark-blue;
+    font-size: 24px;
+    letter-spacing: 0.48px;
+    svg {
+      width: 24px;
+      height: 24px;
+      fill: $color-dark-blue;
+    }
+  }
+}
+
+.c-cta-button--2__info {
+  padding-block-end: rem(3);
+  color: $color-dark-blue;
+  background: $color-white;
+}
+.c-cta-button--2__link {
+  border-radius: 12px;
+  border: 2px solid $color-white;
+  box-shadow: 0px 0px rem(34) 0px rgba(0, 0, 0, 0.05), 0px rem(24) rem(44) 0px rgba(0, 0, 0, 0.05);
+  text-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25);
+  color: $color-white;
+  letter-spacing: 1.44px;
+  background: none;
+  gap: rem(2);
+  svg {
+    fill: $color-white;
+    filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.25));
+  }
+  @include mq("m") {
+    padding-inline-end: 24px;
+    padding-inline-start: 30px;
+    box-shadow: 0px 0px 34px 0px rgba(0, 0, 0, 0.05), 0px 24px 44px 0px rgba(0, 0, 0, 0.05);
+    letter-spacing: 1.92px;
+    color: $color-white;
+    gap: 0px;
+    svg {
+      fill: $color-white;
+      filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.25));
+    }
+  }
+}
+
+// ヘッダーボタン
+
+.c-button-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease-in-out;
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+.c-button-header__top {
+  padding-block-start: rem(2);
+  padding-inline: rem(4);
+  font-size: rem(12);
+  font-weight: 700;
+  line-height: 20px;
+  color: $color-white;
+  font-family: $font-family-robot;
+  border-radius: 8px 8px 0px 0px;
+  border: 1px solid $color-white;
+  background: $color-dark-blue;
+}
+.c-button-header__bottom {
+  padding-block-start: rem(3);
+  padding-block-end: rem(1);
+  padding-inline-start: rem(20);
+  padding-inline-end: rem(20);
+  color: $color-dark-blue;
+  font-size: rem(16);
+  line-height: 20px;
+  font-family: $font-family-robot;
+  border-radius: 0px 0px 8px 8px;
+  border: 1px solid $color-white;
+  background: $color-white;
+}
+
+.c-button-header--2 {
+}
+.c-button-header--2__top {
+  color: $color-dark-blue;
+  background: $color-white;
+  padding-inline: rem(17);
+}
+.c-button-header--2__bottom {
+  padding-inline-start: rem(15);
+  padding-inline-end: rem(15);
+  color: $color-white;
+  background: $color-dark-blue;
+}
+
+// カテゴリーボタン
+.c-button-cat {
+  display: inline-block;
+  font-size: rem(13);
+  font-weight: 400;
+  line-height: 1.6;
+  padding-block-start: rem(4);
+  padding-block-end: rem(2);
+  padding-inline: rem(16);
+  background: $color-white;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  &.update {
+    color: $color-dark-blue;
+  }
+  &.interview {
+    color: $color-purple-2;
+  }
+  &.tips {
+    color: $color-green;
+  }
+  &.news {
+    color: $color-purple;
+  }
+  @include mq("m") {
+    font-size: max(12px, rem(18));
+    line-height: 1.4;
+    padding-block-start: rem(4);
+    padding-block-end: rem(4);
+    padding-inline: rem(20);
+    border-radius: 6px;
+  }
+}
+
+.c-button-cat--s {
+  display: inline-block;
+  font-size: rem(13);
+  font-weight: 400;
+  line-height: 1.6;
+  padding-block-start: rem(4);
+  padding-block-end: rem(2);
+  padding-inline: rem(16);
+  background: $color-white;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  &.update {
+    color: $color-dark-blue;
+  }
+  &.interview {
+    color: $color-purple-2;
+  }
+  &.tips {
+    color: $color-green;
+  }
+  &.news {
+    color: $color-purple;
+  }
+  @include mq("tab") {
+    font-size: 13px;
+  }
+}
+
+// タブボタン
+
+.c-tab-button {
+  display: inline-block;
+  padding-inline-start: rem(12);
+  padding-inline-end: rem(12);
+  padding-block-start: rem(6);
+  padding-block-end: rem(5);
+  border-radius: 0px 12px 12px 0px;
+  font-size: rem(14);
+  letter-spacing: 1.15px;
+  color: $color-blue;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  border: 1px solid $color-blue;
+  background: $color-white;
+  transition: background 0.3s;
+  @include mq("tab") {
+    width: fit-content;
+    padding-inline-start: 18px;
+    padding-inline-end: 16px;
+    padding-block-start: 6px;
+    padding-block-end: 4px;
+    border-radius: 12px 12px 0px 0px;
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  @include mq("m") {
+    font-size: 16px;
+  }
+
+  &[aria-selected="true"] {
+    color: $color-white;
+    background: $color-blue;
+  }
+  &[aria-selected="false"] {
+    @media (any-hover: hover) {
+      &:hover {
+        color: $color-white;
+        background: $color-blue;
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+@use "global" as *;
+
+.p-cta {
+  padding-block-start: rem(49);
+  padding-block-end: rem(49);
+  background: url("./public/assets/img/cta-bg-2.webp") no-repeat center center / cover;
+  @include mq("m") {
+    padding-block-start: rem(74.5);
+    padding-block-end: rem(74);
+  }
+}
+.p-cta__inner {
+  margin-inline: auto;
+  padding-inline: rem(40);
+  max-width: calc(310px + rem(40) * 2);
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(22);
+  @include mq("m") {
+    max-width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  @include mq("ml") {
+    justify-content: center;
+    gap: rem(120);
+  }
+}

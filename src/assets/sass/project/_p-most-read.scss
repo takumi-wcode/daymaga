@@ -1,0 +1,31 @@
+@use "global" as *;
+.p-most-read {
+  padding-block-start: rem(39.5);
+  padding-block-end: rem(40);
+  background: url("public/assets/img/cta-bg-1.webp") no-repeat 50% 50% / cover;
+  @include mq("m") {
+    background: url("public/assets/img/cta-bg-1.webp") no-repeat 43% 50% / cover;
+    padding-block-start: rem(62);
+    padding-block-end: rem(53);
+  }
+}
+.p-most-read__inner {
+  padding-inline-start: rem(2);
+  @include mq("m") {
+    padding-inline-start: calc(158px / 1440px * 100%);
+  }
+}
+.p-most-read__titles {
+  @include mq("m") {
+    max-width: 1070px;
+    padding-inline-end: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+.p-most-read__title {
+  justify-content: flex-start;
+  @include mq("m") {
+  }
+}

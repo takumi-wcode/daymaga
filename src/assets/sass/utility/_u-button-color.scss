@@ -1,0 +1,94 @@
+@use "global" as *;
+
+.u-button-color__blue {
+  color: $color-dark-blue;
+  border-top: 1px solid $color-dark-blue;
+  border-right: 1px solid $color-dark-blue;
+  border-bottom: 1px solid $color-dark-blue;
+  background: $color-white;
+  @include mq("tab") {
+    border: 1px solid $color-dark-blue;
+  }
+  &[aria-selected="true"] {
+    color: $color-white;
+    background: $color-dark-blue;
+  }
+  &[aria-selected="false"] {
+    @media (any-hover: hover) {
+      &:hover {
+        color: $color-white;
+        background: $color-dark-blue;
+      }
+    }
+  }
+}
+.u-button-color__green {
+  color: $color-green;
+  border-top: 1px solid $color-green;
+  border-right: 1px solid $color-green;
+  border-bottom: 1px solid $color-green;
+  background: $color-white;
+  @include mq("tab") {
+    border: 1px solid $color-green;
+  }
+  &[aria-selected="true"] {
+    color: $color-white;
+    background: $color-green;
+  }
+  &[aria-selected="false"] {
+    @media (any-hover: hover) {
+      &:hover {
+        color: $color-white;
+        background: $color-green;
+      }
+    }
+  }
+}
+.u-button-color__purple {
+  font-feature-settings: "vrt2" on;
+  color: #bb7ee1;
+  border-top: 1px solid #bb7ee1;
+  border-right: 1px solid #bb7ee1;
+  border-bottom: 1px solid #bb7ee1;
+  background: $color-white;
+  @include mq("tab") {
+    border: 1px solid #bb7ee1;
+    font-feature-settings: normal;
+  }
+  &[aria-selected="true"] {
+    color: $color-white;
+    background: $color-purple;
+  }
+  &[aria-selected="false"] {
+    @media (any-hover: hover) {
+      &:hover {
+        color: $color-white;
+        background: $color-purple;
+      }
+    }
+  }
+}
+.u-button-color__purple-2 {
+  font-feature-settings: "vrt2" on;
+  color: #816dfa;
+  border-top: 1px solid #816dfa;
+  border-right: 1px solid #816dfa;
+  border-bottom: 1px solid #816dfa;
+  background: $color-white;
+  @include mq("tab") {
+    border: 1px solid #816dfa;
+    font-feature-settings: normal;
+  }
+  &[aria-selected="true"] {
+    color: $color-white;
+    background: $color-purple-2;
+  }
+  &[aria-selected="false"] {
+    @media (any-hover: hover) {
+      &:hover {
+        color: $color-white;
+        background: $color-purple-2;
+      }
+    }
+  }
+}

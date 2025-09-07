@@ -1,0 +1,50 @@
+@use "global" as *;
+
+.p-new-post {
+  padding-block-start: rem(42);
+  padding-block-end: rem(40);
+  @include mq("m") {
+    padding-block-start: rem(36);
+    padding-block-end: rem(40);
+  }
+}
+.p-new-post__inner {
+  padding-inline: rem(44);
+}
+.p-new-post__title {
+  justify-content: flex-start;
+  @include mq("m") {
+    justify-content: center;
+  }
+}
+.p-new-post__cards {
+  margin-block-start: rem(32);
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(20);
+  @include mq("m") {
+    margin-block-start: rem(48);
+    flex-direction: row;
+    justify-content: center;
+    column-gap: rem(40);
+  }
+}
+.p-new-post__card {
+  max-width: 400px;
+  margin-inline: auto;
+  @include mq("m") {
+    width: max(250px, rem(302));
+    margin-inline: 0;
+  }
+}
+.p-new-post__button {
+  margin-block-start: rem(32);
+  margin-inline: auto;
+  max-width: 400px;
+  text-align: right;
+  @include mq("m") {
+    margin-block-start: rem(48);
+    max-width: 100%;
+    text-align: center;
+  }
+}

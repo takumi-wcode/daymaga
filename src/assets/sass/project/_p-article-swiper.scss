@@ -1,0 +1,98 @@
+@use "global" as *;
+.p-article-container {
+  @include mq("m") {
+  }
+}
+.p-article-container--related {
+  margin-block-start: rem(-20);
+}
+.p-article__swiper {
+  margin-block-start: rem(4);
+  padding-inline-end: rem(60);
+  @include mq("m") {
+    margin-block-start: rem(20);
+  }
+}
+.p-article__swiper-wrapper {
+  padding-block: rem(40);
+  padding-inline-start: rem(30);
+}
+.p-article__swiper-slide {
+  width: rem(302);
+  @include mq("tab") {
+    width: 302px;
+  }
+}
+.p-article__swiper-button {
+  margin-block-start: rem(24);
+  margin-inline-end: rem(39);
+  display: flex;
+  column-gap: rem(16);
+  justify-content: flex-end;
+  @include mq("m") {
+    margin-block-start: 0;
+    margin-inline-end: 0;
+  }
+}
+.p-article__swiper-button-prev {
+  background: url("public/assets/img/navigation-left-2.webp") no-repeat center center/ contain;
+  width: rem(48);
+  height: rem(48);
+  &[aria-disabled="true"] {
+    opacity: 0.5;
+  }
+  &[aria-disabled="false"] {
+    opacity: 1;
+    @media (any-hover: hover) {
+      &:hover {
+        opacity: 0.7;
+        cursor: pointer;
+      }
+    }
+  }
+}
+.p-article__swiper-button-prev--blue {
+  background: url("public/assets/img/navigation-left-2-blue.webp") no-repeat center center/ contain;
+}
+.p-article__swiper-button-next {
+  background: url("public/assets/img/navigation-right-2.webp") no-repeat center center/ contain;
+  width: rem(48);
+  height: rem(48);
+  &[aria-disabled="true"] {
+    opacity: 0.5;
+  }
+  &[aria-disabled="false"] {
+    opacity: 1;
+    @media (any-hover: hover) {
+      &:hover {
+        opacity: 0.7;
+        cursor: pointer;
+      }
+    }
+  }
+}
+.p-article__swiper-button-next--blue {
+  background: url("public/assets/img/navigation-right-2-blue.webp") no-repeat center center/ contain;
+}
+
+.p-article__swiper-pagination {
+  margin-inline-start: rem(30);
+  margin-block-start: rem(-16);
+  position: relative;
+  @include mq("m") {
+    margin-block-start: rem(-4);
+  }
+}
+.p-article__swiper-pagination.swiper-pagination-horizontal {
+  border-radius: 4px;
+  background: #dde1f0;
+  width: rem(320);
+  height: rem(8);
+  @include mq("m") {
+    width: rem(1039);
+  }
+}
+.p-article__swiper-pagination .swiper-pagination-progressbar-fill {
+  background: $color-dark-blue;
+  border-radius: 4px;
+}

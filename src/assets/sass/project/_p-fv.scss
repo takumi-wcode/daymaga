@@ -1,0 +1,176 @@
+@use "global" as *;
+
+.p-fv {
+  padding-block-start: rem(160);
+  padding-block-end: rem(20);
+  @include mq("m") {
+    padding-block-start: rem(133);
+    padding-block-end: rem(20);
+  }
+}
+.p-fv__swiper-container {
+  position: relative;
+  margin-block-start: rem(30);
+}
+.p-fv__swiper {
+}
+.p-fv__swiper-wrapper {
+  padding-block-start: rem(13);
+  padding-block-end: rem(30);
+  @include mq("m") {
+    padding-block-start: rem(39);
+  }
+}
+.p-fv__swiper-slide {
+  width: rem(302);
+  margin-inline: auto;
+  margin-block-start: 0;
+  transition: margin-block-start 0.2s ease-in-out;
+  &.swiper-slide-active {
+    margin-block-start: rem(-13);
+  }
+  @include mq("ms") {
+    width: rem(400);
+  }
+  @include mq("m") {
+    width: rem(596);
+    &.swiper-slide-active {
+      margin-block-start: rem(-39);
+    }
+  }
+}
+.p-fv__swiper-button {
+  position: absolute;
+  top: rem(135);
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  width: rem(372);
+  @include layer(overlay-text);
+  @include mq("ms") {
+    width: rem(450);
+    top: rem(170);
+  }
+  @include mq("m") {
+    width: rem(756);
+    top: rem(262);
+  }
+}
+.p-fv__swiper-button-prev {
+  position: relative;
+  width: rem(36);
+  height: rem(36);
+  border-radius: 50%;
+  background: $color-dark-blue;
+  filter: drop-shadow(0px 4px 34px rgba(0, 0, 0, 0.15));
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("public/assets/img/navigation-left.webp") no-repeat center center / contain;
+    top: 50%;
+    left: rem(4);
+    translate: 0 -50%;
+    width: rem(23);
+    height: rem(18);
+  }
+}
+.p-fv__swiper-button-next {
+  position: relative;
+  width: rem(36);
+  height: rem(36);
+  border-radius: 50%;
+  background: $color-dark-blue;
+  filter: drop-shadow(0px 4px 34px rgba(0, 0, 0, 0.15));
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("public/assets/img/navigation-right.webp") no-repeat center center / contain;
+    top: 50%;
+    left: rem(6);
+    translate: 0 -50%;
+    width: rem(23);
+    height: rem(18);
+  }
+}
+
+.p-fv__swiper-card {
+  padding: rem(16);
+  background: $color-white;
+  border-radius: 12px;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.03), 0px 5px 30px 0px rgba(20, 43, 78, 0.2);
+  transition: opacity 0.2s ease-in-out;
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+  @include mq("m") {
+    padding: rem(28);
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.02), 0px 16px 30px 0px rgba(0, 0, 0, 0.06);
+  }
+}
+.p-fv__swiper-card-img {
+  img {
+    border-radius: 8px;
+    aspect-ratio: 270/157.5;
+    object-fit: cover;
+  }
+  @include mq("m") {
+    img {
+      aspect-ratio: 540/303.75;
+    }
+  }
+}
+.p-fv__swiper-card-body {
+  margin-block-start: rem(7);
+  @include mq("m") {
+    margin-block-start: rem(12);
+    padding-inline-start: rem(8);
+  }
+}
+.p-fv__swiper-card-data {
+  color: $color-light-gray;
+  font-size: rem(12);
+  font-weight: 400;
+  line-height: 1.2;
+  @include mq("m") {
+    font-size: max(10px, rem(14));
+  }
+}
+.p-fv__swiper-card-title {
+  margin-block-start: rem(5);
+  font-size: rem(15);
+  letter-spacing: 0.3px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2; // 表示したい行数を指定
+  overflow: hidden;
+  text-overflow: ellipsis; // あった方が良い場合がある
+  white-space: normal; // nowrap を打ち消す場合
+  @include mq("m") {
+    margin-block-start: rem(7);
+    font-size: max(14px, rem(20));
+    line-height: 1.6;
+    letter-spacing: 1px;
+  }
+}
+.p-fv__swiper-card-category {
+  margin-block-start: rem(8);
+}
+.p-fv__swiper-card-tags {
+  overflow: hidden;
+  margin-block-start: rem(12);
+  display: flex;
+  column-gap: rem(8);
+  @include mq("m") {
+    margin-block-start: rem(16);
+    column-gap: rem(16);
+  }
+}
+.p-fv__swiper-card-tag {
+  flex-shrink: 0;
+}

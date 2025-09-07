@@ -1,0 +1,81 @@
+@use "global" as *;
+
+.c-card {
+  padding: rem(16);
+  border-radius: 12px;
+  background: $color-white;
+  transition: opacity 0.3s;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.03), 0px 5px 30px 0px rgba(20, 43, 78, 0.2);
+  @include mq("m") {
+    padding: 16px;
+    &.--single {
+      padding-block-end: rem(12);
+    }
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+.c-card__img {
+  img {
+    aspect-ratio: 270/157.5;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}
+.c-card__body {
+  margin-block-start: rem(7);
+  @include mq("tab") {
+    margin-block-start: 7px;
+  }
+}
+.c-card__data {
+  color: $color-light-gray;
+  font-size: rem(12);
+  font-weight: 400;
+  line-height: 1.2;
+  // @include mq("m") {
+  //   font-size: max(10px, rem(12));
+  // }
+  @include mq("tab") {
+    font-size: 12px;
+  }
+}
+.c-card__title {
+  margin-block-start: rem(5);
+  font-size: rem(15);
+  letter-spacing: 0.3px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2; // 表示したい行数を指定
+  overflow: hidden;
+  text-overflow: ellipsis; // あった方が良い場合がある
+  white-space: normal; // nowrap を打ち消す場合
+  // @include mq("m") {
+  //   font-size: max(14px, rem(15));
+  // }
+  @include mq("tab") {
+    font-size: 15px;
+  }
+}
+.c-card__category {
+  margin-block-start: rem(8);
+  @include mq("tab") {
+    margin-block-start: 8px;
+  }
+}
+.c-card__tags {
+  overflow: hidden;
+  margin-block-start: rem(12);
+  display: flex;
+  column-gap: rem(8);
+  @include mq("tab") {
+    margin-block-start: 12px;
+    column-gap: 8px;
+  }
+}
+.c-card__tag {
+  flex-shrink: 0;
+}

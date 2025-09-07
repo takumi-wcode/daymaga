@@ -1,0 +1,83 @@
+@use "global" as *;
+
+.p-search {
+  padding-block-start: rem(190);
+  padding-block-end: rem(50);
+  @include mq("tab") {
+    padding-block-start: rem(204);
+  }
+}
+.p-search__inner {
+  padding-inline: rem(20);
+  max-width: 480px;
+  margin-inline: auto;
+  @include mq("tab") {
+    max-width: calc(1010px + rem(20) * 2);
+  }
+  @include mq("ml") {
+  }
+}
+.p-search__title {
+  padding-block-start: rem(10);
+  padding-block-end: rem(6);
+  padding-inline-start: rem(20);
+  padding-inline-end: rem(28);
+  display: inline-block;
+  background-color: $color-blue;
+  border-radius: 16px 16px 0px 0px;
+  font-size: rem(15);
+  color: $color-white;
+  font-weight: 700;
+  line-height: 1.5;
+  font-family: $font-family-title;
+  letter-spacing: rem(2.25);
+  @include mq("tab") {
+    padding-block-start: 12px;
+    padding-block-end: 8px;
+    padding-inline-start: 34px;
+    padding-inline-end: 43px;
+    font-size: 28px;
+    letter-spacing: 4.2px;
+  }
+}
+.p-search__title-main {
+}
+.p-search__title-sub {
+  margin-inline-start: rem(14);
+  @include mq("tab") {
+    margin-inline-start: 20px;
+  }
+}
+.p-search__cards {
+  padding-block: rem(16);
+  padding-inline: rem(22);
+  border-radius: 0px 20px 20px 20px;
+  border: 1px solid $color-blue;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(12);
+  @include mq("tab") {
+    padding-block: rem(32);
+    padding-inline: rem(30);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: rem(18);
+    row-gap: rem(16);
+  }
+  @include mq("ml") {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.p-search__pagination {
+  margin-block-start: rem(54);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: rem(8);
+  flex-wrap: wrap;
+  @include mq("tab") {
+    margin-block-start: rem(60);
+  }
+}

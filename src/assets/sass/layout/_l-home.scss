@@ -1,0 +1,12 @@
+@use "global" as *;
+
+.l-home {
+  padding-block-start: rem(142);
+}
+
+.l-home__pagination {
+  padding-block-end: rem(39);
+  @include mq("tab") {
+    padding-block-end: rem(96);
+  }
+}
